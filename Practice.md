@@ -7,7 +7,7 @@ Open [Practice](https://atombowl.web.app/practice_home.html) from the home page.
 3. Pick one of the six game modes at the bottom.
 4. The moderator reads the question aloud while the text types out letter by letter (text and speech are not perfectly synced). Buzz with the **spacebar** or by clicking the question, then type your answer.
 
-Answers are checked by **AtomCorrect**, which tolerates typos and spelling variants. You can turn it off in [Settings](Home).
+Answers are checked by **AtomCorrect**, which tolerates typos and spelling variants. You can turn it off in [[Settings|Accounts-and-Settings]].
 
 ### Scoring and timing (NSB rules)
 

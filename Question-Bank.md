@@ -11,4 +11,4 @@ We recommend **Bank B**: text is closer to a real round because everyone reads a
 
 - **Filters** narrow questions by bank, division and topic. Everything runs in your browser.
 - **Practice Question** opens a question in the practice engine. This is currently buggy and may not work.
-- **Tutor** (AI explanations) is not available yet. See [section 4](Home).
+- **Tutor** (AI explanations) is not available yet. See the [[Roadmap]].
